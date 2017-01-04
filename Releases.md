@@ -1,7 +1,11 @@
 # Releases
 
+<a name="v0.4.0"></a>
+### 3 January, 2017 ::  Version 0.4.0 
+* Upgrade RDF4J to 4.1.2
+
 <a name="v0.3.0"></a>
-### Next Release ::  Version 0.3.0 
+### 26 Feb, 2016 ::  Version 0.3.0 
 * Upgrade Jena to v3
 
 <a name="v0.2.1"></a>
